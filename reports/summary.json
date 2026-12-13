@@ -1,0 +1,39 @@
+{
+  "base_n": 12215,
+  "base_otd_pct": 96.62709783053623,
+  "middle_n": 17279,
+  "middle_otd_pct": 91.30736732449795,
+  "current_n": 20627,
+  "current_otd_pct": 87.11882484122752,
+  "recovery_n": 19643,
+  "recovery_otd_pct": 95.82548490556432,
+  "decline_pp": 9.508272989308708,
+  "standardized_q1_otd_pct": 87.10685820863004,
+  "category_missing_support_pct": 0.06549324600900532,
+  "first_signal_week": "2017-10-16",
+  "signal_after_week": "2017-10-23",
+  "bridge_total_pp": 9.50827298930871,
+  "quality": {
+    "source_rows": {
+      "olist_orders_dataset": 99441,
+      "olist_customers_dataset": 99441,
+      "olist_order_items_dataset": 112650,
+      "olist_products_dataset": 32951,
+      "olist_sellers_dataset": 3095
+    },
+    "orders_total": 99441,
+    "eligible": 96470,
+    "excluded": 2971,
+    "delivered_missing_dates": 8,
+    "multi_item_eligible": 9635,
+    "missing_handover_or_limit": 1,
+    "mirror_commit": "6e7f3d9b614655007f94dda9063ac3d5fb14fed9",
+    "sha256_gzip": {
+      "olist_orders_dataset": "568f79f75ada2731fe7b0757d681da42dd7fdb96d450261e472f75fed5a86183",
+      "olist_customers_dataset": "2aa155eb4bf6f514ffb6c164575470fc19d33aa04a4bf34f8510f820a30c4813",
+      "olist_order_items_dataset": "9f6a286ffe90cd96f44d635672eb1d9b5dcc67cd3ca57579737be55483099d41",
+      "olist_products_dataset": "e9e1083be6fc909df2414a45d6fa8802a5c239f7a6c8d23489444a97f2025c99",
+      "olist_sellers_dataset": "f6f5e86c64f38de5e15b107007cfba3dc46d2adfed1146fb94d26f0197bd56f9"
+    }
+  }
+}
